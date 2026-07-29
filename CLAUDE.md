@@ -25,6 +25,7 @@ is stdlib and intentionally not in `requirements.txt`.
 pip install -r requirements.txt   # openai + python-dotenv only
 cp .env.example .env              # then fill in OPENAI_API_KEY
 python db/build_db.py             # (re)builds db/itsm.db from schema.sql + generated sample data, prints row counts
+python semantics/build_semantics.py   # populates the meta_* semantic layer tables in db/itsm.db (run after db/build_db.py)
 python spike/naive_nl2sql.py "your question"   # Day 1 naive spike (built during the workshop, not yet present)
 ```
 
